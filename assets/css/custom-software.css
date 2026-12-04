@@ -1,0 +1,13 @@
+/* assets/css/custom-software.css
+   Loaded ONLY on /service/custom-software, on top of the shared style.css */
+
+.content ul {
+  background: #f0f7ff;
+  border-left: 3px solid var(--primary);
+  padding: 16px 16px 16px 36px;
+  border-radius: 6px;
+}
+
+.content ul li {
+  margin-bottom: 8px;
+}
